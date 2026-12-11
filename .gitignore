@@ -12,3 +12,6 @@ data/cache/*
 dist/
 *.tsbuildinfo
 .DS_Store
+
+# Garmin OAuth tokens (never commit)
+.garmin-tokens/
